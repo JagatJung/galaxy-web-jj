@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #05070f;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+}
+
+.morph-card {
+  will-change: transform, opacity;
+  box-shadow:
+    0 28px 60px -12px rgba(2, 4, 12, 0.92),
+    0 0 28px rgba(56, 189, 248, 0.2),
+    0 0 48px rgba(192, 132, 252, 0.14),
+    inset 0 1px 0 rgba(191, 219, 254, 0.18);
+}
